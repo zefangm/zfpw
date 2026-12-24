@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="{{ page.lang | default: 'en' }}"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{% if page.title %}{{ page.title | escape }} · {% endif %}Zefang Min 闵泽方</title>
+<meta name="description" content="{{ page.description | default: site.description | escape }}">
+<meta name="author" content="Zefang Min">
+<link rel="canonical" href="{{ page.url | absolute_url }}">
+<meta property="og:image" content="{{ '/assets/autumn.jpg' | absolute_url }}">
+<meta property="og:title" content="{{ page.title | default: site.title | escape }}">
+<link rel="icon" href="{{ '/assets/seal.svg' | relative_url }}">
+<link rel="alternate" type="application/atom+xml" title="Zefang Min · Blog" href="{{ '/feed.xml' | relative_url }}">
+<link rel="stylesheet" href="{{ '/assets/site.css' | relative_url }}?v=1">
+</head>
+<body><a class="skip" href="#main">Skip to content</a>
+<header><div class="frame bar">
+<a class="brand" href="{{ '/' | relative_url }}" aria-label="Zefang Min, home"><img src="{{ '/assets/seal.svg' | relative_url }}" alt="" width="35" height="35"><span lang="zh">闵泽方</span></a>
+<nav aria-label="Main">
+{% assign tabs = 'Home,Research,Blog,CV' | split: ',' %}
+{% for tab in tabs %}{% assign target = tab | downcase | prepend: '/' | append: '/' %}{% if tab == 'Home' %}{% assign target = '/' %}{% endif %}
+<a {% if page.tab == tab or tab == 'Blog' and page.layout == 'post' %}aria-current="page"{% endif %} href="{{ target | relative_url }}">{{ tab }}</a>
+{% endfor %}
+<a class="contact" href="mailto:zefang.min@uconn.edu" aria-label="Email Zefang Min"><svg viewBox="0 0 24 24" width="21" height="21" stroke="currentColor" fill="none" stroke-width="1.55"><rect x="2" y="5" width="20" height="14" rx="2"/><path d="m3 6 9 7 9-7"/></svg><span>Contact</span></a>
+</nav></div></header>
+<main id="main">{{ content }}</main>
+<footer><div class="frame bar"><span>© {{ site.time | date: "%Y" }} Zefang Min</span><div><a href="mailto:zefang.min@uconn.edu">zefang.min@uconn.edu</a><a href="https://github.com/zefangm">GitHub</a><a href="{{ '/feed.xml' | relative_url }}">RSS</a></div></div></footer>
+</body></html>

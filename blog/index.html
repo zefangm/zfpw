@@ -1,0 +1,11 @@
+---
+layout: default
+title: Blog
+tab: Blog
+description: Notes on historical research, reading and working with primary sources.
+---
+<div class="frame page"><div class="row"><h1>Blog</h1><a href="{{ '/feed.xml' | relative_url }}">RSS feed</a></div>
+{% assign years = site.posts | group_by_exp: "post", "post.date | date: '%Y'" %}
+{% for year in years %}<h2 class="year">{{ year.name }}</h2>
+{% for post in year.items %}{% include entry.html %}{% endfor %}
+{% endfor %}</div>

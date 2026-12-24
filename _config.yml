@@ -1,0 +1,18 @@
+title: Zefang Min
+author: Zefang Min
+description: Research on late imperial China, historical geography and digital humanities by Zefang Min.
+url: "https://zefangm.github.io"
+baseurl: "/zfpw"
+permalink: /blog/:year/:month/:day/:title/
+timezone: America/New_York
+future: false
+plugins:
+  - jekyll-feed
+  - jekyll-sitemap
+defaults:
+  - scope:
+      path: ""
+      type: posts
+    values:
+      layout: post
+exclude: [README.md, Gemfile, Gemfile.lock]
