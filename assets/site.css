@@ -65,3 +65,7 @@ header .bar{height:68px}.brand img{width:29px;height:29px}.brand{font-size:1.18r
 @media(max-width:540px){.brand span{display:none}nav{gap:4vw}.links{font-size:.87rem}.links a:first-child{padding:12px}.intro h1{font-size:14vw}.intro p+p{font-size:.98rem}.cv .row{display:block}.cv h1{font-size:2.75rem}footer .bar div{flex-wrap:wrap}.page>h1{margin-bottom:24px}.row{gap:8px}.row h2{font-size:1.58rem}}
 @media(prefers-reduced-motion:reduce){*{transition:none!important}}
 @media print{header,footer,button,.skip,.credit,.links{display:none!important}.frame{width:100%}.page{padding:0}.cv section{padding:12px 0}body{background:white;font-size:11pt}h1,h2,h3{break-after:avoid}p,li{break-inside:avoid}}
+
+.cv .cv-tools{align-items:center;margin:0}.cv-tools a{background:var(--red);color:white;padding:10px 16px;border-radius:3px;text-decoration:none}.cv-tools a:hover{background:#65281b}
+@media(max-width:640px){.cv .row{display:block}.cv .cv-tools{margin-top:18px}}
+@media print{.cv .cv-tools{display:none}}
