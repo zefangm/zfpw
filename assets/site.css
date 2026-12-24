@@ -76,3 +76,15 @@ header .bar{height:68px}.brand img{width:29px;height:29px}.brand{font-size:1.18r
 .writing,.reading{border-bottom:1px solid var(--line);padding-bottom:12px}.reading,.elsewhere{padding-top:24px}.elsewhere{border:0}
 .journal .row{margin-bottom:0}.journal .entry:first-of-type{border:0}.journal h3{font-size:1.42rem}.journal h2{font-size:1.66rem}}
 @media print{.bio{width:100%}.research-heading img{display:none}}
+
+.prose h1{text-wrap:balance}
+.prose p.subtitle{font-style:italic;font-size:1.35rem;line-height:1.4;margin:-.25rem 0 1rem}
+.prose blockquote{margin:1.6em 0;border-left:2px solid var(--red);padding-left:1.25em;font-size:1.1em}
+.prose blockquote p{margin:.45em 0}
+.prose sup{line-height:0;font:500 .72em/0 var(--sans)}
+.prose .footnote{text-decoration:none;padding:0 .12em}
+.prose .footnotes{margin-top:3rem;border-top:1px solid var(--line);padding-top:.6em;font-size:1rem;line-height:1.55;color:var(--muted)}
+.prose .footnotes ol{padding-left:1.55rem}
+.prose .footnotes p{margin:.65em 0}
+.prose .footnotes li:target,.prose sup:target{background:#f7edda}
+.prose [id]{scroll-margin-top:3rem}

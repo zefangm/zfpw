@@ -4,7 +4,8 @@ layout: default
 <article class="frame page prose">
 <a class="kicker" href="{{ '/blog/' | relative_url }}">Blog</a>
 <h1>{{ page.title | escape }}</h1>
-<div class="byline">Zefang Min &nbsp; · &nbsp; <time datetime="{{ page.date | date_to_xmlschema }}">{{ page.date | date: "%B %-d, %Y" }}</time></div>
+{% if page.subtitle %}<p class="subtitle">{{ page.subtitle | escape }}</p>{% endif %}
+<div class="byline">Zefang Min &nbsp; · &nbsp; <time datetime="{{ page.date | date_to_xmlschema }}">{{ page.date | date: "%B %-d, %Y" }}</time>{% if page.kind %} &nbsp; · &nbsp; {{ page.kind | escape }}{% endif %}</div>
 {{ content }}
 <div class="end"><a href="{{ '/blog/' | relative_url }}">All posts</a></div>
 </article>
