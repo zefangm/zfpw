@@ -26,12 +26,16 @@ lang: zh-CN
 
 图片放在 assets/ 下，在文章里写 `![图片说明](/zfpw/assets/photo.jpg)`。修改已有文章时直接编辑 _posts 中对应的文件。
 
+## 正在阅读
+
+编辑 `_data/reading.yml`。有书时去掉 `[]`，按文件中的例子填写书名和作者。没有书时保留 `[]`。
+
 ## Pages
 
 - index.html — homepage
 - research/index.html — research
 - cv/index.html — public CV
-- john-leach/index.html — standalone portfolio
+- john-leach/index.html — redirect to [standalone portfolio](https://github.com/zefangm/john-leach)
 - assets/site.css — styles
 - _layouts/ and _includes/ — shared templates
 - blog/index.html — archive

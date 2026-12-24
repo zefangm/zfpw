@@ -4,43 +4,22 @@ body{margin:0;color:var(--ink);background:var(--paper);font:1.16rem/1.66 var(--s
 main{flex:1}a{color:var(--red);text-underline-offset:.24em;text-decoration-thickness:1px}a:hover{text-decoration:none}a:focus-visible{outline:2px solid var(--red);outline-offset:5px}
 .skip{position:absolute;top:-100px;background:white;padding:10px;z-index:10}.skip:focus{top:0}
 .frame{width:min(85%,1160px);margin:auto}
-.bar,.brand,nav,.row,.links,.contact,footer .bar div{display:flex;align-items:center}
+.bar,.brand,nav,.row,.contact,footer .bar div{display:flex;align-items:center}
 .bar,.row{justify-content:space-between}
 header{border-bottom:1px solid var(--line)}
 header .bar{height:80px}
-.bar a,.projects a,.entry{color:inherit;text-decoration:none}
+.bar a,.entry{color:inherit;text-decoration:none}
 .brand{gap:12px;font:600 1.52rem "Kaiti SC",KaiTi,STKaiti,"Songti SC",serif;letter-spacing:.13em}
 nav{gap:clamp(24px,3vw,52px);font:500 .95rem var(--sans)}
 nav a{padding:7px 0;border-bottom:2px solid transparent}
 nav a[aria-current]{color:var(--red);border-color:currentColor}
 .contact{gap:8px}.contact svg{width:19px}
-.bar a:hover,.entry:hover h3,.projects a:hover h3{color:var(--red)}
+.bar a:hover,.entry:hover h3{color:var(--red)}
 h1,h2,h3,h4,p{margin:0}h1,h2,h3,h4{font-weight:400;line-height:1.13;text-wrap:balance}
 h1{font-size:clamp(3.3rem,6vw,5.75rem);letter-spacing:-.055em}
 h2{font-size:clamp(2rem,3vw,2.85rem);letter-spacing:-.035em}
 h3{font-size:clamp(1.45rem,2vw,1.87rem);letter-spacing:-.025em;line-height:1.22}
-.hero{position:relative;isolation:isolate;background:#f5f2e9;border-bottom:1px solid var(--line)}
-.scene{position:absolute;inset:0 0 0 31%;overflow:hidden;z-index:-1;mask-image:linear-gradient(90deg,transparent 0%,#0002 14%,#000d 45%,#000 72%)}
-.scene img{position:absolute;top:0;left:0;width:100%;height:100%;object-fit:cover;object-position:70% 44%;transform:scale(1.43);transform-origin:68% 43%;filter:saturate(.65) contrast(1.1) brightness(1.08)}
-.intro{width:46%;max-width:510px;padding:clamp(60px,5vw,84px) 0}
-.intro h1{font-size:clamp(3.8rem,6.55vw,6.6rem);margin:0 0 22px}
-.intro p{font-size:clamp(1.16rem,1.53vw,1.48rem);line-height:1.5}
-.intro p+p{margin-top:13px;font:1.04rem/1.65 var(--sans);color:#41463f}
-.links{gap:28px;margin-top:28px;font:550 .94rem var(--sans)}
-.links a:first-child{background:#85321f;color:white;text-decoration:none;padding:14px 21px;border-radius:3px}
-.links a:first-child:hover{background:#65281b}
-.credit{position:absolute;right:2%;bottom:12px;color:#312b23;background:#f9f6ebe0;padding:4px 9px;text-decoration:none;font:.79rem/1.35 var(--serif)}.credit:hover{text-decoration:underline}
-.group{padding:52px 0 62px}.group+.group{border-top:1px solid var(--line)}
 .row{align-items:baseline;gap:20px;margin-bottom:27px}.row a,.end,.byline,time,footer,.resources{font:500 .93rem/1.55 var(--sans)}
-.projects{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:2.6%}
-.picture{aspect-ratio:1.94;overflow:hidden;background:#e9dec5;margin-bottom:21px;position:relative}
-.picture img{width:100%;height:100%;object-fit:cover;transition:scale .4s}
-.map img{transform:scale(1.45);transform-origin:62% 54%;filter:saturate(.7)}
-.boston img{transform:scale(1.13);object-position:50% 25%}
-.projects a:hover img{scale:1.05}
-.book{background:linear-gradient(110deg,#cbb891,#f5edd5 40%,#e9dbba 78%,#c8b38d);container-type:inline-size}
-.book div{writing-mode:vertical-rl;position:absolute;right:4%;top:8%;height:250%;width:100%;transform:rotate(-5deg);border-top:4px double #59442e;padding-top:4px;color:#362e22;font:5.8cqw/1.62 "Kaiti SC",KaiTi,STKaiti,"Songti SC","Noto Serif CJK TC",serif}
-.book span,.book b{display:block;border-right:1px solid #86654890;height:100%}.book b{font-size:7.1cqw;letter-spacing:.05em}.book span:first-of-type{padding-top:6cqw;color:#882f21}
 .kicker{display:block;color:var(--red);font:600 .78rem/1.6 var(--sans);letter-spacing:.115em;text-transform:uppercase;margin-bottom:8px}
 .entry{display:grid;grid-template-columns:20% 1fr;align-items:baseline;padding:26px 0;border-top:1px solid var(--line)}
 .entry p{margin-top:9px;color:var(--muted)}
@@ -53,19 +32,45 @@ footer{border-top:1px solid var(--line);font-size:.86rem}footer .bar{padding:28p
 .byline{margin-bottom:40px}.end{margin-top:40px;border-top:1px solid var(--line);padding-top:20px}
 .study,.cv section{border-top:1px solid var(--line);padding:36px 0;scroll-margin-top:10px}
 .study h2,.cv h2{font-size:clamp(1.75rem,3vw,2.35rem);margin:0 0 20px}.study p,.cv p{max-width:750px;margin:12px 0}.resources{display:flex;flex-wrap:wrap;gap:12px 24px;margin-top:22px}.cv h3{font-size:1.38rem;margin:24px 0 5px}.cv li{margin:8px 0}.cv ul{padding-left:1.15em}.cv button{color:var(--red);background:none;border:0;border-bottom:1px solid currentColor;font:500 .92rem var(--sans);cursor:pointer;padding:0 0 2px}
-@media(max-width:1050px){.frame{width:89%}.intro{width:50%}.scene{left:37%}.projects{gap:20px}.links{gap:17px}}
+@media(max-width:1050px){.frame{width:89%}}
 @media(max-width:780px){
 header .bar{height:68px}.brand img{width:29px;height:29px}.brand{font-size:1.18rem;gap:7px}.contact span{display:none}nav{gap:18px;font-size:.89rem}
-.hero{display:flex;flex-direction:column}.intro{width:100%;max-width:570px;padding:42px 0 0}.intro h1{margin-bottom:15px}
-.scene{position:relative;inset:auto;height:39vw;min-height:160px;order:2;mask-image:linear-gradient(transparent,#000 30%)}
-.scene img{transform-origin:60% 43%}.credit{z-index:1;bottom:6px;font-size:.72rem}
-.projects{grid-template-columns:1fr;gap:38px}.picture{aspect-ratio:2.4;margin-bottom:14px}.projects h3{font-size:1.7rem}
-.group,.page{padding:36px 0}.entry{grid-template-columns:1fr;gap:9px}.bar,footer .bar div{gap:12px}footer .bar{align-items:start;flex-direction:column}.row{margin-bottom:22px}.row a{font-size:.85rem}.row h2{font-size:1.85rem}
+.page{padding:36px 0}.entry{grid-template-columns:1fr;gap:9px}.bar,footer .bar div{gap:12px}footer .bar{align-items:start;flex-direction:column}.row{margin-bottom:22px}.row a{font-size:.85rem}.row h2{font-size:1.85rem}
 }
-@media(max-width:540px){.brand span{display:none}nav{gap:4vw}.links{font-size:.87rem}.links a:first-child{padding:12px}.intro h1{font-size:14vw}.intro p+p{font-size:.98rem}.cv .row{display:block}.cv h1{font-size:2.75rem}footer .bar div{flex-wrap:wrap}.page>h1{margin-bottom:24px}.row{gap:8px}.row h2{font-size:1.58rem}}
+@media(max-width:540px){.brand span{display:none}nav{gap:4vw}.cv .row{display:block}.cv h1{font-size:2.75rem}footer .bar div{flex-wrap:wrap}.page>h1{margin-bottom:24px}.row{gap:8px}.row h2{font-size:1.58rem}}
 @media(prefers-reduced-motion:reduce){*{transition:none!important}}
-@media print{header,footer,button,.skip,.credit,.links{display:none!important}.frame{width:100%}.page{padding:0}.cv section{padding:12px 0}body{background:white;font-size:11pt}h1,h2,h3{break-after:avoid}p,li{break-inside:avoid}}
+@media print{header,footer,button,.skip{display:none!important}.frame{width:100%}.page{padding:0}.cv section{padding:12px 0}body{background:white;font-size:11pt}h1,h2,h3{break-after:avoid}p,li{break-inside:avoid}}
 
 .cv .cv-tools{align-items:center;margin:0}.cv-tools a{background:var(--red);color:white;padding:10px 16px;border-radius:3px;text-decoration:none}.cv-tools a:hover{background:#65281b}
 @media(max-width:640px){.cv .row{display:block}.cv .cv-tools{margin-top:18px}}
 @media print{.cv .cv-tools{display:none}}
+
+/* Home */
+.portrait{position:relative;isolation:isolate;background:#f7f5ed;border-bottom:1px solid var(--line)}
+.bio{width:58%;max-width:655px;padding:clamp(45px,4vw,70px) 0;font-size:clamp(1.12rem,1.35vw,1.27rem);line-height:1.54}
+.bio h1{font-size:clamp(3.55rem,5.45vw,5.15rem);letter-spacing:-.045em}
+.motto{font-size:clamp(1.4rem,1.9vw,1.8rem);font-style:italic;color:var(--red);line-height:1.32;margin:14px 0 23px;text-wrap:pretty;max-width:25em}
+.bio p+p:not(.motto){margin-top:14px}
+.wash{position:absolute;inset:0 0 0 46%;overflow:hidden;z-index:-1;mask-image:linear-gradient(90deg,transparent 1%,#0001 18%,#000c 49%,black 80%);opacity:.85}
+.wash img{width:100%;height:100%;object-fit:cover;object-position:73% 44%;transform:scale(1.44);transform-origin:73% 43%;filter:grayscale(.33) brightness(1.08)}
+.attribution{position:absolute;right:1.7%;bottom:11px;font-size:.8rem;color:#383731;padding:2px 7px;background:#faf8f0dc;text-decoration:none}
+.attribution:hover{text-decoration:underline}
+.journal{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr);gap:7%;padding:46px 0 54px}
+.journal h2{font-size:clamp(1.8rem,2.45vw,2.25rem)}
+.journal .row{margin-bottom:22px}.journal .entry{grid-template-columns:1fr;gap:7px;padding:20px 0}
+.journal time,.elsewhere small{font:400 .86rem/1.5 var(--sans);color:var(--muted)}
+.journal .entry p{font-size:1.1rem;line-height:1.48;max-width:32em}.journal h3{font-size:1.6rem}
+.shelf{border-left:1px solid var(--line);padding-left:clamp(26px,4vw,55px)}
+.reading{padding-bottom:18px}.reading p,.blank{display:block;margin-top:12px}.blank{color:#877763}
+.elsewhere{border-top:1px solid var(--line);padding-top:21px}.elsewhere h2{font-size:1.55rem}
+.elsewhere ul{list-style:none;margin:15px 0 0;padding:0;font-size:1.08rem;line-height:1.5}
+.elsewhere li+li{margin-top:10px}.elsewhere small{display:inline-block;margin-left:4px}
+@media(max-width:850px){
+.bio{width:65%}.wash{left:52%}.journal{gap:5%;grid-template-columns:1.15fr 1fr}.shelf{padding-left:20px}}
+@media(max-width:720px){
+.portrait{display:flex;flex-direction:column}.bio{width:100%;padding:32px 0 0;font-size:1.08rem}.bio h1{font-size:clamp(2.8rem,12vw,4rem)}.motto{font-size:1.34rem;margin:10px 0 17px}
+.wash{position:relative;inset:auto;height:31vw;max-height:176px;order:2;mask-image:linear-gradient(transparent,#000 40%)}.wash img{transform-origin:60% 43%}
+.attribution{font-size:.75rem;bottom:5px}.journal{display:block;padding:30px 0 40px}.shelf{border:0;padding:0}
+.writing,.reading{border-bottom:1px solid var(--line);padding-bottom:12px}.reading,.elsewhere{padding-top:24px}.elsewhere{border:0}
+.journal .row{margin-bottom:0}.journal .entry:first-of-type{border:0}.journal h3{font-size:1.42rem}.journal h2{font-size:1.66rem}}
+@media print{.wash,.attribution{display:none}.bio{width:100%}}

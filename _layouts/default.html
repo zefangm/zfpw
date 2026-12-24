@@ -9,13 +9,13 @@
 <meta property="og:title" content="{{ page.title | default: site.title | escape }}">
 <link rel="icon" href="{{ '/assets/seal.svg' | relative_url }}">
 <link rel="alternate" type="application/atom+xml" title="Zefang Min · Blog" href="{{ '/feed.xml' | relative_url }}">
-<link rel="stylesheet" href="{{ '/assets/site.css' | relative_url }}?v=2">
+<link rel="stylesheet" href="{{ '/assets/site.css' | relative_url }}?v=3">
 </head>
 <body><a class="skip" href="#main">Skip to content</a>
 <header><div class="frame bar">
 <a class="brand" href="{{ '/' | relative_url }}" aria-label="Zefang Min, home"><img src="{{ '/assets/seal.svg' | relative_url }}" alt="" width="35" height="35"><span lang="zh">闵泽方</span></a>
 <nav aria-label="Main">
-{% assign tabs = 'Home,Research,Blog,CV' | split: ',' %}
+{% assign tabs = 'Home,Blog,Research,CV' | split: ',' %}
 {% for tab in tabs %}{% assign target = tab | downcase | prepend: '/' | append: '/' %}{% if tab == 'Home' %}{% assign target = '/' %}{% endif %}
 <a {% if page.tab == tab or tab == 'Blog' and page.layout == 'post' %}aria-current="page"{% endif %} href="{{ target | relative_url }}">{{ tab }}</a>
 {% endfor %}
