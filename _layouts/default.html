@@ -17,7 +17,7 @@
 <nav aria-label="Main">
 {% assign tabs = 'Home,Blog,Research,CV' | split: ',' %}
 {% for tab in tabs %}{% assign target = tab | downcase | prepend: '/' | append: '/' %}{% if tab == 'Home' %}{% assign target = '/' %}{% endif %}
-<a {% if page.tab == tab or tab == 'Blog' and page.layout == 'post' %}aria-current="page"{% endif %} href="{{ target | relative_url }}">{{ tab }}</a>
+<a {% if page.tab == tab or tab == 'Blog' and page.layout == 'post' %}aria-current="page"{% endif %} href="{{ target | relative_url }}{% if tab == 'Research' %}?v={{ site.time | date: '%s' }}{% endif %}">{{ tab }}</a>
 {% endfor %}
 <a class="contact" href="mailto:zefang.min@uconn.edu" aria-label="Email Zefang Min"><svg viewBox="0 0 24 24" width="21" height="21" stroke="currentColor" fill="none" stroke-width="1.55"><rect x="2" y="5" width="20" height="14" rx="2"/><path d="m3 6 9 7 9-7"/></svg><span>Contact</span></a>
 </nav></div></header>
