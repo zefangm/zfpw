@@ -22,12 +22,17 @@ description: "Zefang Min · A statistician by training, a historian in the makin
     {% for post in site.posts limit:5 %}{% include entry.html %}{% endfor %}
   </section>
   <aside class="shelf">
+    {% if site.data.reading.size > 0 %}
     <section class="reading"><h2>Currently reading</h2>
-      {% for book in site.data.reading %}<p><cite>{{ book.title | escape }}</cite> · {{ book.author | escape }}</p>{% else %}<span aria-hidden="true" class="blank">—</span>{% endfor %}
+      {% for book in site.data.reading %}<p><cite>{{ book.title | escape }}</cite> · {{ book.author | escape }}</p>{% endfor %}
     </section>
+    {% endif %}
     <section class="elsewhere"><h2>Projects</h2>
       <ul>
-        <li><a href="https://zefangm.github.io/fudian-zoucao/"><span lang="zh-Hant">《撫滇奏草》</span> Digital Project</a></li>
+        <li><a href="research/#mu-family">The Mu Family in Ming Yunnan</a> <small>Abstract</small></li>
+        <li><a href="research/#yunnan">War and Ming Rule in Eastern Yunnan</a></li>
+        <li><a href="https://zefangm.github.io/fudian-zoucao/about.html"><i>Fudian zoucao</i> · Digital Edition</a></li>
+        <li><a href="research/#weishan">Water and Land at Weishan Lake</a> <small>Proposal</small></li>
         <li><a href="https://zefangm.github.io/john-leach/">The Life and Times of John Leach</a></li>
         <li><a href="https://zefangm.github.io/min-genealogy/">The Min Lineage of Tengzhou</a></li>
       </ul>

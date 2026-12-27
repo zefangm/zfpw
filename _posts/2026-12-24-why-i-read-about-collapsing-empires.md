@@ -22,7 +22,7 @@ Take a sentence written in 1623 by Min Hongxue, then the senior civil official i
 
 I like the repetition in the Chinese. At the end of each half of the sentence are the same two characters, 此兵, “these troops.” A perfectly good case could be made for sending reinforcements to Guizhou. An equally good case could be made for defending Yunnan. Put the two requests side by side and you could easily count the same men twice.
 
-Suppose the army advances. Who stays behind to guard the road? Where will the grain come from, and who can persuade the people along the way to deliver it? The answers tell me a good deal about what holding a province meant in practice.
+Suppose the army advances. [Who stays behind to guard the road?]({{ '/research/' | relative_url }}#yunnan) Where will the grain come from, and who can persuade the people along the way to deliver it? The answers tell me a good deal about what holding a province meant in practice.
 
 ## What a crisis lets me see
 
@@ -38,5 +38,5 @@ There is a danger in having read so many books about how the story ends. I can r
 
 That is where I like to stop reading for a moment. If I were counting on those men to come to my relief, what reason would I have to think they would arrive?
 
-[^1]: Min Hongxue, [*Fu Dian Zoucao*](https://zefangm.github.io/fudian-zoucao/), juan 3, “斩普安首叛报捷疏.”
+[^1]: Min Hongxue, [*Fudian zoucao*](https://zefangm.github.io/fudian-zoucao/), juan 3, “斩普安首叛报捷疏.”
 [^2]: Benedict Anderson, *Imagined Communities: Reflections on the Origin and Spread of Nationalism*, rev. ed. (London: Verso, 2006), 86.

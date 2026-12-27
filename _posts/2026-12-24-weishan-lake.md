@@ -46,6 +46,8 @@ I would like to follow one disputed tract closely enough to draw three lines on 
 
 I started by asking who owned the land beneath a lake. The question I most want to put to the records now is a little different. When officials asked who had been there before, how far back were they willing to look?
 
+[Research proposal · Water, Land, and Local Conflict around Weishan Lake]({{ '/research/' | relative_url }}#weishan)
+
 [^1]: Han Zhaoqing 韩昭庆, “南四湖演变过程及其背景分析,” *地理科学* 20, no. 2 (2000), 133–38.
 [^2]: Zeng Guofan 曾国藩, “查办湖团酌筹善后事宜折,” Tongzhi 5, second lunar month, day 8 (1866). Bao Tianyuan 鲍田原, “湖团移民的自救与抗争——以动荡社会的灾民自救为中心考察,” *齐鲁师范学院学报* 37, no. 1 (2022), 123–33.
 [^3]: Government Administration Council, approval of the establishment of Weishan County, August 22, 1953, document no. 136. State Council, approval of boundary adjustments, July 11, 1956. Both are reprinted in *微山县志*, “文献辑要.”

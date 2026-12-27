@@ -31,7 +31,7 @@ footer{border-top:1px solid var(--line);font-size:.86rem}footer .bar{padding:28p
 .prose p,.prose ul{margin:1.15em 0}.prose img{max-width:100%}.prose h2{font-size:2rem;margin-top:1.6em}.prose h3{margin-top:1.4em}.prose pre{overflow:auto}.prose table{display:block;overflow:auto}
 .byline{margin-bottom:40px}.end{margin-top:40px;border-top:1px solid var(--line);padding-top:20px}
 .study,.cv section{border-top:1px solid var(--line);padding:36px 0;scroll-margin-top:10px}
-.study h2,.cv h2{font-size:clamp(1.75rem,3vw,2.35rem);margin:0 0 20px}.study p,.cv p{max-width:750px;margin:12px 0}.resources{display:flex;flex-wrap:wrap;gap:12px 24px;margin-top:22px}.cv h3{font-size:1.38rem;margin:24px 0 5px}.cv li{margin:8px 0}.cv ul{padding-left:1.15em}.cv button{color:var(--red);background:none;border:0;border-bottom:1px solid currentColor;font:500 .92rem var(--sans);cursor:pointer;padding:0 0 2px}
+.study h2,.cv h2{font-size:clamp(1.75rem,3vw,2.35rem);margin:0 0 20px}.study h3{margin-top:26px;scroll-margin-top:20px}.study p,.cv p{max-width:750px;margin:12px 0}.resources{display:flex;flex-wrap:wrap;gap:12px 24px;margin-top:22px}.cv h3{font-size:1.38rem;margin:24px 0 5px}.cv li{margin:8px 0}.cv ul{padding-left:1.15em}.cv button{color:var(--red);background:none;border:0;border-bottom:1px solid currentColor;font:500 .92rem var(--sans);cursor:pointer;padding:0 0 2px}
 @media(max-width:1050px){.frame{width:89%}}
 @media(max-width:780px){
 header .bar{height:68px}.brand img{width:29px;height:29px}.brand{font-size:1.18rem;gap:7px}.contact span{display:none}nav{gap:18px;font-size:.89rem}
@@ -66,7 +66,7 @@ header .bar{height:68px}.brand img{width:29px;height:29px}.brand{font-size:1.18r
 .journal .entry p{font-size:1.1rem;line-height:1.48;max-width:32em}.journal h3{font-size:1.6rem}
 .shelf{border-left:1px solid var(--line);padding-left:clamp(26px,4vw,55px)}
 .reading{padding-bottom:18px}.reading p,.blank{display:block;margin-top:12px}.blank{color:#877763}
-.elsewhere{border-top:1px solid var(--line);padding-top:21px}.elsewhere h2{font-size:1.55rem}
+:where(.reading) + .elsewhere{border-top:1px solid var(--line);padding-top:21px}.elsewhere h2{font-size:1.55rem}
 .elsewhere ul{list-style:none;margin:15px 0 0;padding:0;font-size:1.08rem;line-height:1.5}
 .elsewhere li+li{margin-top:10px}.elsewhere small{display:inline-block;margin-left:4px}
 @media(max-width:850px){
